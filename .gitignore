@@ -1,0 +1,72 @@
+# save as: C:\Users\mohit\Desktop\AutoReelWebsite\save_gitignore.py
+
+import os
+
+BASE = r"C:\Users\mohit\Desktop\AutoReelWebsite"
+
+gitignore = """
+# Virtual environment
+venv/
+
+# User uploaded files
+uploads/
+
+# Generated output videos
+output/
+
+# Music cache
+music/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Windows
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
+"""
+
+readme = """
+# AutoReel Generator
+
+A fully free self-hosted Flask website that automatically generates
+professional vertical reels (1080x1920) from your photos with:
+
+- AI captions via Ollama llama3.2
+- Edge-TTS voiceover (5 voice options)
+- Word-by-word animated subtitles
+- Ken Burns camera movement (zoom, pan)
+- Auto music generation
+- Color grading + vignette
+- Progress bar + download button
+
+## Setup
+
+### Requirements
+- Python 3.12
+- Ollama with llama3.2 model
+- Windows 10 / Linux / Mac
+
+### Install
+
+```bash
+# Clone the repo
+git clone https://github.com/YOURNAME/AutoReelGenerator.git
+cd AutoReelGenerator
+
+# Create virtual environment
+python -m venv venv
+venv\\Scripts\\activate        # Windows
+source venv/bin/activate      # Mac/Linux
+
+# Install dependencies
+pip install -r requirements.txt
